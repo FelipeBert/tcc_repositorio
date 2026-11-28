@@ -1,0 +1,4 @@
+modelo_llm,n_avaliacoes,correcao_tecnica_media,alinhamento_material_media,clareza_enunciado_media,qualidade_alternativas_media,adequacao_pedagogica_media,nota_geral_media,correcao_tecnica_pct_adequado,alinhamento_material_pct_adequado,clareza_enunciado_pct_adequado,qualidade_alternativas_pct_adequado,adequacao_pedagogica_pct_adequado,pct_adequado_geral,taxa_aprovacao_pct
+gemini,32,0.96875,,0.796875,0.890625,0.703125,0.83984375,93.75,0.0,71.875,84.375,46.875,74.21875,81.25
+gpt,32,0.78125,,0.6875,0.96875,0.625,0.765625,68.75,0.0,62.5,96.875,50.0,69.53125,46.875
+llama,26,0.7115384615384616,,0.8846153846153846,0.46153846153846156,0.40384615384615385,0.6153846153846154,65.38461538461539,0.0,80.76923076923077,38.46153846153847,19.230769230769234,50.96153846153846,46.15384615384615
