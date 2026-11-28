@@ -63,7 +63,7 @@ Os prompts completos estão em `02_geracao/prompts/prompts.json`.
 
 ### 3. Avaliação por especialistas (`03_avaliacao/`)
 
-As 45 questões foram avaliadas de forma independente por dois especialistas, em uma aplicação web desenvolvida com Streamlit e PostgreSQL. Cada questão recebeu uma das notas Adequado, Parcial ou Inadequado em quatro critérios:
+As 45 questões foram avaliadas de forma independente por dois especialistas, em uma aplicação web desenvolvida com Streamlit, com as respostas armazenadas em um banco PostgreSQL hospedado no Amazon RDS (AWS). Cada questão recebeu uma das notas Adequado, Parcial ou Inadequado em quatro critérios:
 
 1. Correção técnica e gabarito
 2. Clareza do enunciado
@@ -105,6 +105,13 @@ Tudo foi consolidado no relatório `quality_report.pdf`.
 ```
 
 O material didático das aulas e os artigos consultados ficam em `materiais/`, que não é versionada.
+
+## Anonimização dos dados
+
+Para preservar a privacidade dos avaliadores e a segurança da infraestrutura, alguns dados deste repositório não correspondem aos reais:
+
+- **E-mails dos avaliadores:** os e-mails em `03_avaliacao/resultados/avaliacoes.csv` são fictícios e servem só para distinguir os avaliadores. As notas, decisões e comentários são os registrados de fato.
+- **Banco de dados:** o `03_avaliacao/docker-compose.yml` sobe um PostgreSQL local com credenciais genéricas. Na coleta real das avaliações, a aplicação usou um banco PostgreSQL no Amazon RDS (AWS), cujas credenciais e endereço não estão no repositório.
 
 ## Referências consultadas
 
