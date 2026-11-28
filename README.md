@@ -6,7 +6,7 @@ Repositório do Trabalho de Conclusão de Curso. Reúne os códigos, os prompts,
 |---|---|
 | **Autor** | `Felipe Bertulino da Silva` |
 | **Orientador(a)** | `Anderson Pinheiro Cavalcanti` |
-| **Curso / Instituição** | `Engenharia da Computação / UFRPE |
+| **Curso / Instituição** | `Engenharia da Computação - UFRPE` |
 | **Ano** | 2026 | 
 
 ## Sobre o trabalho
