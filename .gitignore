@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+.env
+*.pem
+03_avaliacao/deploy/
+
+01_embeddings/chroma_db/
+*.db
+*.pdf
+*.txt
+!requirements*.txt
