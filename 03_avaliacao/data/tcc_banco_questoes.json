@@ -1,0 +1,1438 @@
+{
+  "projeto": "TCC - Gerador de Questões",
+  "total_alvo": 50,
+  "total_gerado": 45,
+  "pdfs": [
+    "aula10.pdf",
+    "aula11.pdf"
+  ],
+  "distribuicao_llm": {
+    "llama": 13,
+    "gemini": 16,
+    "gpt": 16
+  },
+  "distribuicao_formato": {
+    "multipla_escolha_codigo": 13,
+    "assercao_razao": 16,
+    "discursiva_rubrica": 16
+  },
+  "questoes": [
+    {
+      "numero": 1,
+      "nivel_bloom": "Lembrar",
+      "enunciado": "Considere a classe abaixo:\n\npublic class Carro {\n    private String cor;\n    private int velocidade;\n    public void acelerar() {\n        velocidade += 10;\n    }\n}\n\nQual é o tipo de membro da variável 'velocidade'?",
+      "alternativas": {
+        "A": "Membro interno do programa",
+        "B": "Membro interno da classe",
+        "C": "Membro externo da classe",
+        "D": "Membro interno do método",
+        "E": "Membro interno do objeto"
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "A variável 'velocidade' é declarada dentro da classe, mas fora de qualquer método, portanto é um membro interno da classe.",
+        "erro_A": "Membros internos do programa são variáveis globais, não declaradas dentro de classes.",
+        "erro_C": "Membros externos da classe são métodos ou classes que não fazem parte da classe atual.",
+        "erro_D": "Membros internos do método são parâmetros ou variáveis locais dentro de um método.",
+        "erro_E": "Membros internos do objeto são atributos ou métodos que são instâncias de uma classe, não membros da classe em si."
+      },
+      "pagina_origem": "Página 5",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "academico_rigoroso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 1
+      }
+    },
+    {
+      "numero": 2,
+      "nivel_bloom": "Compreender",
+      "assertiva_I": "Em Programação Orientada a Objetos, uma classe é a estrutura fundamental que agrupa tanto os dados que a descrevem, conhecidos como atributos, quanto as operações que ela pode executar, conhecidas como métodos.",
+      "assertiva_II": "PORQUE o princípio de encapsulamento determina que uma classe deve agrupar suas propriedades (atributos) e seus comportamentos (métodos) como membros internos, definindo assim suas responsabilidades.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "5, 6, 7",
+      "gabarito_comentado": {
+        "veredicto_I": "true. A assertiva descreve corretamente o papel de uma classe, que é agrupar dados (atributos) e operações (métodos), conforme indicado nos textos: 'Encapsulam propriedades (atributos) e comportamentos (métodos)' (Página 5) e a definição de Atributos e Métodos (Página 6).",
+        "veredicto_II": "true. A assertiva explica corretamente o conceito de encapsulamento, que é o agrupamento de atributos e métodos como membros internos de uma classe, o que define suas responsabilidades. Isso é suportado por: 'Logo, atributos e métodos são membros internos de uma classe' (Página 5) e 'Ao construir uma classe, temos que definir quais são as suas responsabilidades' (Página 7).",
+        "relacao_causal": "true",
+        "justificativa_final": "A alternativa A está correta. A Assertiva I define o que é uma classe em termos de seus componentes (atributos e métodos). A Assertiva II fornece a razão fundamental para essa estrutura: o princípio do encapsulamento, que une dados e comportamentos em uma única entidade, definindo suas responsabilidades.",
+        "armadilha_dos_distratores": "Alternativa B: Incorreta. A relação é causal e direta. O encapsulamento não é apenas um fato correlacionado, mas a razão de ser da estrutura descrita na Assertiva I. Alternativa C: Incorreta. A Assertiva II é uma definição precisa de encapsulamento, conforme o contexto. Alternativa D: Incorreta. A Assertiva I é uma definição correta e fundamental de uma classe em POO. Alternativa E: Incorreta. Ambas as assertivas são conceitualmente corretas e fundamentadas no material de referência."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Compreender",
+        "numero_global": 2
+      }
+    },
+    {
+      "numero": 3,
+      "nivel_bloom": "Aplicar",
+      "cenario": "Considere um sistema de gerenciamento de biblioteca onde cada livro é representado como um objeto. Cada livro possui atributos como título, autor e ano de publicação, e métodos como emprestar() e devolver().",
+      "questao": "Aplique os conceitos de Programação Orientada a Objetos para descrever como você modelaria a classe Livro. Inclua a definição dos atributos e métodos, e explique como esses elementos interagem entre si.",
+      "pontos_obrigatorios": [
+        "Definição clara dos atributos da classe Livro, como título, autor e ano de publicação.",
+        "Descrição dos métodos da classe, como emprestar() e devolver(), e suas funcionalidades.",
+        "Explicação sobre como os atributos e métodos se relacionam e interagem dentro da classe."
+      ],
+      "gabarito_referencia": "A classe Livro pode ser definida com os atributos: String titulo, String autor, int anoPublicacao. Os métodos podem incluir emprestar() que altera um estado de disponibilidade do livro e devolver() que reverte esse estado. A interação ocorre quando um usuário chama emprestar(), que verifica se o livro está disponível (usando um atributo booleano) e, se sim, altera esse atributo para false, indicando que o livro foi emprestado.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Identifica e define corretamente os atributos da classe Livro."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Descreve de forma clara os métodos e suas funcionalidades."
+        },
+        "criterio_3": {
+          "peso": 4,
+          "criterio": "Explica adequadamente a interação entre atributos e métodos na classe."
+        }
+      },
+      "pagina_origem": "N/A",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 3
+      }
+    },
+    {
+      "numero": 4,
+      "nivel_bloom": "Analisar",
+      "enunciado": "Considere a classe abaixo:\n\npublic class Carro {\n    private String cor;\n    private int velocidade;\n    public Carro(String cor, int velocidade) {\n        this.cor = cor;\n        this.velocidade = velocidade;\n    }\n}\n\nQual é o propósito do construtor nesse exemplo?",
+      "alternativas": {
+        "A": "Definir comportamentos associados à classe Carro.",
+        "B": "Iniciar os atributos do objeto com valores específicos.",
+        "C": "Criar uma instância da classe Carro.",
+        "D": "Definir a capacidade de executar ações do objeto.",
+        "E": "Fornecer um método para acessar os atributos da classe."
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "O construtor é responsável por inicializar os atributos do objeto com valores específicos, nesse caso, cor e velocidade.",
+        "erro_A": "Comportamentos são definidos por métodos, não por construtores.",
+        "erro_C": "A criação de instâncias é feita ao chamar o construtor, não é o propósito dele.",
+        "erro_D": "A capacidade de executar ações é definida por métodos, não por construtores.",
+        "erro_E": "Métodos são usados para acessar atributos, não os construtores."
+      },
+      "pagina_origem": "19",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Analisar",
+        "numero_global": 4
+      }
+    },
+    {
+      "numero": 5,
+      "nivel_bloom": "Lembrar",
+      "assertiva_I": "Em programação orientada a objetos, atributos e métodos são definidos como membros internos de uma classe.",
+      "assertiva_II": "PORQUE as classes são estruturas concebidas para encapsular propriedades, que correspondem aos atributos, e comportamentos, que correspondem aos métodos.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "5",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeiro. O texto afirma explicitamente: 'Logo, atributos e métodos são membros internos de uma classe' (Página 5).",
+        "veredicto_II": "Verdadeiro. O texto estabelece que as classes 'Encapsulam propriedades (atributos) e comportamentos (métodos)' (Página 5).",
+        "relacao_causal": "Verdadeiro. A segunda assertiva justifica a primeira. O fato de as classes encapsularem atributos e métodos é a razão pela qual estes são considerados seus membros internos. O próprio texto utiliza o conectivo 'Logo' para indicar essa consequência.",
+        "justificativa_final": "A alternativa A está correta, pois ambas as assertivas são verdadeiras e a segunda explica o motivo da primeira. A natureza encapsuladora das classes é o fundamento para que seus atributos e métodos sejam considerados seus membros internos.",
+        "armadilha_dos_distratores": "A alternativa B poderia ser considerada se a relação de causalidade não fosse direta, mas o texto a estabelece claramente com o termo 'Logo'. As alternativas C, D e E são incorretas porque ambas as proposições são factualmente verdadeiras com base no texto fornecido."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 5
+      }
+    },
+    {
+      "numero": 6,
+      "nivel_bloom": "Compreender",
+      "cenario": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o software em torno de objetos, que são instâncias de classes. Cada objeto possui atributos, que são variáveis que definem suas características, e métodos, que são comportamentos que os objetos podem executar. Por exemplo, um carro pode ser um objeto que possui atributos como cor e modelo, e métodos como acelerar e frear.",
+      "questao": "Explique os principais conceitos da Programação Orientada a Objetos, destacando a importância dos atributos e métodos na definição do comportamento e das características dos objetos.",
+      "pontos_obrigatorios": [
+        "Definir o que é Programação Orientada a Objetos e sua relevância no desenvolvimento de software.",
+        "Descrever a função dos atributos como variáveis que definem as características dos objetos.",
+        "Explicar o papel dos métodos como comportamentos que os objetos podem executar."
+      ],
+      "gabarito_referencia": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o desenvolvimento de software em torno de objetos, permitindo uma modelagem mais intuitiva e próxima da realidade. Os atributos são variáveis que representam as características dos objetos, como cor e modelo em um carro, enquanto os métodos são as ações que esses objetos podem realizar, como acelerar ou frear. Essa estrutura facilita a manutenção e a reutilização de código, tornando o desenvolvimento mais eficiente.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Define corretamente a Programação Orientada a Objetos e sua importância."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Descreve adequadamente a função dos atributos na definição de objetos."
+        },
+        "criterio_3": {
+          "peso": 4,
+          "criterio": "Explica claramente o papel dos métodos como comportamentos dos objetos."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Compreender",
+        "numero_global": 6
+      }
+    },
+    {
+      "numero": 7,
+      "nivel_bloom": "Aplicar",
+      "enunciado": "Considere a classe `Carro` com atributos `cor` e `marca` e método `ligar`. Qual é o papel do construtor nessa classe?",
+      "alternativas": {
+        "A": "O construtor é responsável por inicializar os atributos `cor` e `marca`.",
+        "B": "O construtor é um método que define como os atributos do objeto são inicializados.",
+        "C": "O construtor é um método que não possui tipo de retorno e não fica visível no código.",
+        "D": "O construtor é responsável por executar ações como acelerar e correr.",
+        "E": "O construtor é um atributo que armazena a capacidade de executar ações."
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "O construtor é um método especial que define como os atributos do objeto são inicializados. Ele é responsável por definir a inicialização dos atributos quando um objeto é criado.",
+        "erro_A": "O construtor não é responsável por inicializar os atributos, mas sim por definir como eles são inicializados.",
+        "erro_C": "O construtor possui tipo de retorno e fica visível no código.",
+        "erro_D": "O construtor não é responsável por executar ações.",
+        "erro_E": "O construtor não é um atributo, mas sim um método."
+      },
+      "pagina_origem": "19",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "pedagogico_reflexivo",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 7
+      }
+    },
+    {
+      "numero": 8,
+      "nivel_bloom": "Analisar",
+      "assertiva_I": "Em Programação Orientada a Objetos, os atributos (variáveis) e métodos (comportamentos) são definidos como membros internos de uma classe.",
+      "assertiva_II": "PORQUE a especificação desses membros é o que estabelece as responsabilidades da classe, determinando o que ela pode fazer e quais características possui.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "5, 6, 7",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. O texto afirma explicitamente que atributos e métodos são membros internos de uma classe (Página 5) e os define como 'variáveis declaradas dentro da classe' e 'métodos internos da classe' (Página 6).",
+        "veredicto_II": "Verdadeira. O texto explica que ao construir uma classe, é necessário definir suas responsabilidades, questionando 'O que ela faz? Quais são suas características?' (Página 7), o que corresponde diretamente à função dos métodos (comportamentos) e atributos (propriedades).",
+        "relacao_causal": "Verdadeira. A definição dos membros (atributos e métodos) é o mecanismo pelo qual as responsabilidades de uma classe são implementadas. Portanto, a assertiva II justifica corretamente a importância de definir os membros internos mencionados na assertiva I.",
+        "justificativa_final": "A primeira assertiva estabelece um fato sobre a estrutura de uma classe (membros internos). A segunda assertiva explica o propósito ou a razão de ser dessa estrutura: definir as responsabilidades da classe. A relação é causal e direta, pois é através da declaração de atributos e da implementação de métodos que se materializam as características e os comportamentos de uma classe.",
+        "armadilha_dos_distratores": "A alternativa B é um distrator comum para quem reconhece a veracidade de ambas as afirmações, mas não consegue estabelecer a relação de causa e efeito entre elas. A alternativa C poderia atrair quem entende o conceito de membros, mas não o conecta ao conceito de 'responsabilidades'. A alternativa D é improvável, pois a definição de membros internos é um conceito fundamental e claramente exposto."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "pedagogico_reflexivo",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Analisar",
+        "numero_global": 8
+      }
+    },
+    {
+      "numero": 9,
+      "nivel_bloom": "Analisar",
+      "cenario": "Considere o conceito de Programação Orientada a Objetos (POO), que se baseia na criação de objetos que possuem atributos e métodos. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor', 'modelo' e 'ano', e métodos como 'acelerar()' e 'frear()'.",
+      "questao": "Analise como a POO facilita o desenvolvimento de software em comparação com paradigmas de programação tradicionais. Discuta a importância dos atributos e métodos na definição do comportamento dos objetos e como isso impacta a modularidade e a reutilização de código.",
+      "pontos_obrigatorios": [
+        "Explicar como a POO permite a modelagem de objetos do mundo real, facilitando a compreensão do código.",
+        "Discutir a importância dos atributos na definição do estado dos objetos e dos métodos na definição de suas ações.",
+        "Analisar como a POO contribui para a modularidade e reutilização de código, permitindo a criação de classes e instâncias."
+      ],
+      "gabarito_referencia": "A Programação Orientada a Objetos (POO) facilita o desenvolvimento de software ao permitir a modelagem de objetos que representam entidades do mundo real, tornando o código mais intuitivo e fácil de entender. Os atributos definem o estado dos objetos, enquanto os métodos definem suas ações, permitindo que os desenvolvedores encapsulem dados e comportamentos relacionados. Isso resulta em maior modularidade, pois classes podem ser criadas e reutilizadas em diferentes contextos, promovendo a reutilização de código e a manutenção mais fácil do software.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Explica claramente como a POO modela objetos do mundo real e facilita a compreensão do código."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Discute a importância dos atributos e métodos na definição do comportamento dos objetos."
+        },
+        "criterio_3": {
+          "peso": 4,
+          "criterio": "Analisa como a POO contribui para a modularidade e reutilização de código, com exemplos relevantes."
+        }
+      },
+      "pagina_origem": "N/A",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "pedagogico_reflexivo",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 9
+      }
+    },
+    {
+      "numero": 10,
+      "nivel_bloom": "Compreender",
+      "enunciado": "Considere a classe abaixo:\n\npublic class Carro {\n    private String cor;\n    private int velocidade;\n    public void acelerar() {\n        velocidade += 10;\n    }\n}\n\nQual é o papel do atributo 'velocidade' nessa classe?",
+      "alternativas": {
+        "A": "É um método para calcular a velocidade do carro.",
+        "B": "É um comportamento associado à classe Carro.",
+        "C": "É uma variável declarada dentro da classe, mas fora de qualquer método.",
+        "D": "É um construtor que inicializa os atributos do objeto.",
+        "E": "É um membro interno da classe que encapsula a propriedade da velocidade."
+      },
+      "resposta_correta": "E",
+      "explicacao": {
+        "fundamentacao": "O atributo 'velocidade' é um membro interno da classe que encapsula a propriedade da velocidade, pois é uma variável declarada dentro da classe e não é um método.",
+        "erro_A": "O atributo 'velocidade' não é um método, mas sim uma variável.",
+        "erro_B": "O atributo 'velocidade' não é um comportamento associado à classe Carro, mas sim uma propriedade.",
+        "erro_C": "O atributo 'velocidade' é declarado dentro da classe e não é um método.",
+        "erro_D": "O atributo 'velocidade' não é um construtor, mas sim uma variável declarada dentro da classe."
+      },
+      "pagina_origem": "Página 5",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "academico_rigoroso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Compreender",
+        "numero_global": 10
+      }
+    },
+    {
+      "numero": 11,
+      "nivel_bloom": "Aplicar",
+      "assertiva_I": "Ao desenvolver um software de simulação de trânsito, um programador cria a classe `Carro` e, a partir dela, instancia múltiplos objetos que podem invocar o método `acelerar()` para alterar seu estado de velocidade.",
+      "assertiva_II": "PORQUE, em Programação Orientada a Objetos, a classe funciona como um molde que define atributos e métodos, e os objetos, que são as instâncias da classe, são os elementos que efetivamente executam as ações definidas no molde.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3, 5, 6",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. A assertiva descreve um cenário prático de aplicação dos conceitos de POO. O texto afirma que 'Ao escrever código Java, você está escrevendo classes' (Página 5) e que 'Cada um destes objetos tem a capacidade de executar ações' como 'Acelerar' (Página 3). A criação de múltiplos objetos a partir de uma única classe é a essência da instanciação.",
+        "veredicto_II": "Verdadeira. A assertiva define corretamente a relação entre classe e objeto. O texto suporta essa definição ao afirmar que classes 'Encapsulam propriedades (atributos) e comportamentos (métodos)' (Página 5), funcionando como um molde, e que os objetos são os que executam as ações (Página 3).",
+        "relacao_causal": "Verdadeira. A assertiva II explica precisamente o mecanismo fundamental da POO que torna a situação descrita na assertiva I possível. A razão pela qual se pode criar múltiplos objetos `Carro` que executam a ação `acelerar` é exatamente porque a classe `Carro` serve como um molde (definindo o método) e os objetos são as instâncias ativas que executam esse método.",
+        "justificativa_final": "A alternativa A está correta porque ambas as assertivas são verdadeiras e a segunda justifica a primeira. A prática de instanciar objetos a partir de uma classe para que eles executem ações é uma aplicação direta do princípio de que classes são moldes e objetos são as instâncias que materializam os comportamentos definidos nesses moldes.",
+        "armadilha_dos_distratores": "B) O erro é não reconhecer a relação causal direta; a assertiva II não é apenas uma verdade paralela, mas o fundamento teórico que permite a ação da assertiva I. C) O erro é acreditar que a definição de classe/objeto na assertiva II está incorreta, talvez confundindo o papel da classe (molde) com o do objeto (instância ativa). D) O erro é considerar o cenário prático da assertiva I como falso, o que indicaria uma falha em aplicar o conceito teórico a um exemplo concreto. E) O erro é uma incompreensão completa dos conceitos fundamentais de classe e objeto."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 11
+      }
+    },
+    {
+      "numero": 12,
+      "nivel_bloom": "Analisar",
+      "cenario": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o software em torno de objetos, que são instâncias de classes. Cada objeto possui atributos (ou propriedades) que representam suas características e métodos (ou comportamentos) que definem suas ações. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor' e 'modelo', e métodos como 'acelerar' e 'frear'.",
+      "questao": "Analise a importância dos conceitos de atributos e métodos na Programação Orientada a Objetos. Como esses elementos contribuem para a criação de software mais eficiente e organizado?",
+      "pontos_obrigatorios": [
+        "Definir claramente o que são atributos e métodos dentro do contexto da POO.",
+        "Explicar como a utilização de atributos e métodos permite a encapsulação e a modularidade do código.",
+        "Discutir como esses conceitos facilitam a manutenção e a escalabilidade do software."
+      ],
+      "gabarito_referencia": "Os atributos são variáveis que armazenam o estado de um objeto, enquanto os métodos são funções que definem o comportamento desse objeto. A utilização desses conceitos na POO permite a encapsulação, onde os dados e comportamentos são agrupados, promovendo a modularidade do código. Isso resulta em um software mais organizado, pois cada objeto pode ser tratado como uma unidade independente. Além disso, a separação de responsabilidades facilita a manutenção, pois alterações em um objeto não afetam diretamente outros, e a escalabilidade é aprimorada, pois novos objetos podem ser adicionados sem a necessidade de reescrever o código existente.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Define corretamente atributos e métodos no contexto da POO."
+        },
+        "criterio_2": {
+          "peso": 4,
+          "criterio": "Explica como atributos e métodos promovem encapsulação e modularidade."
+        },
+        "criterio_3": {
+          "peso": 3,
+          "criterio": "Discute a importância desses conceitos para manutenção e escalabilidade do software."
+        }
+      },
+      "pagina_origem": "N/A",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Analisar",
+        "numero_global": 12
+      }
+    },
+    {
+      "numero": 13,
+      "nivel_bloom": "Lembrar",
+      "enunciado": "Considere a classe abaixo:\n\nclass Carro {\n    private String cor;\n    private int velocidade;\n    public void acelerar() {\n        velocidade += 10;\n    }\n}\n\nQual é o tipo de membro da variável velocidade?",
+      "alternativas": {
+        "A": "Membro interno de comportamento",
+        "B": "Membro interno de propriedade",
+        "C": "Membro externo de comportamento",
+        "D": "Membro externo de propriedade",
+        "E": "Membro de instância"
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "A variável velocidade é um atributo da classe Carro, portanto é um membro interno de propriedade.",
+        "erro_A": "A variável velocidade não é um método, portanto não é um membro interno de comportamento.",
+        "erro_C": "A variável velocidade não está fora da classe, portanto não é um membro externo de comportamento.",
+        "erro_D": "A variável velocidade é um atributo da classe Carro, portanto não é um membro externo de propriedade.",
+        "erro_E": "A variável velocidade é um atributo da classe Carro, portanto não é um membro de instância."
+      },
+      "pagina_origem": "Página 5",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 13
+      }
+    },
+    {
+      "numero": 14,
+      "nivel_bloom": "Compreender",
+      "assertiva_I": "Em programação orientada a objetos, uma classe é a estrutura fundamental que encapsula tanto os dados, na forma de atributos, quanto os comportamentos, na forma de métodos.",
+      "assertiva_II": "PORQUE, ao ser construída, uma classe deve ter suas responsabilidades definidas, estabelecendo o que ela faz e quais são suas características, não podendo executar ações fora desse escopo.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "5, 6, 7",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeiro. Conforme as páginas 5 e 6, as classes 'Encapsulam propriedades (atributos) e comportamentos (métodos)', sendo os atributos 'variáveis declaradas dentro da classe' e os métodos 'comportamentos associados à classe'.",
+        "veredicto_II": "Verdadeiro. A página 7 afirma que, ao construir uma classe, é necessário definir 'quais são as suas responsabilidades', incluindo 'O que ela faz? Quais são suas características?', e que 'Ela não pode fazer algo fora das suas responsabilidades'.",
+        "relacao_causal": "Verdadeiro.",
+        "justificativa_final": "A assertiva II justifica corretamente a I. A necessidade de definir um conjunto claro de responsabilidades para uma classe (o que ela faz e quais suas características) é o princípio que fundamenta sua estrutura, que encapsula métodos (comportamentos/o que faz) e atributos (propriedades/características).",
+        "armadilha_dos_distratores": "A alternativa B poderia ser escolhida caso o candidato não percebesse a relação causal direta entre a definição de responsabilidades e a estrutura de encapsulamento. As alternativas C, D e E são incorretas, pois ambas as assertivas são verdadeiras e se sustentam integralmente no texto de referência."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Compreender",
+        "numero_global": 14
+      }
+    },
+    {
+      "numero": 15,
+      "nivel_bloom": "Aplicar",
+      "cenario": "Considere um sistema de gerenciamento de veículos que utiliza a Programação Orientada a Objetos. Neste sistema, cada veículo é representado como um objeto que possui atributos como 'marca', 'modelo' e 'ano', além de métodos como 'acelerar()' e 'frear()'.",
+      "questao": "Utilize os conceitos de Programação Orientada a Objetos para descrever como os atributos e métodos dos objetos podem interagir entre si e com outros objetos no sistema de gerenciamento de veículos. Explique a importância dessa interação para o funcionamento do sistema.",
+      "pontos_obrigatorios": [
+        "Descrever como os atributos dos objetos influenciam o comportamento dos métodos.",
+        "Explicar como os métodos podem afetar outros objetos dentro do sistema.",
+        "Discutir a relevância da interação entre objetos para a eficiência e funcionalidade do sistema."
+      ],
+      "gabarito_referencia": "Os atributos dos objetos, como 'marca', 'modelo' e 'ano', definem as características dos veículos e influenciam o comportamento dos métodos, como 'acelerar()' e 'frear()'. Por exemplo, o método 'acelerar()' pode depender do 'ano' do veículo para determinar sua velocidade máxima. Além disso, ao acelerar um veículo, pode haver interação com outros objetos, como um semáforo, que pode afetar a ação de frear. Essa interação é crucial para o funcionamento do sistema, pois permite que os objetos trabalhem em conjunto, simulando um ambiente realista e eficiente, onde as ações de um veículo podem impactar diretamente outros veículos e elementos do sistema.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Descreve corretamente a interação entre atributos e métodos dos objetos."
+        },
+        "criterio_2": {
+          "peso": 4,
+          "criterio": "Explica de forma clara como os métodos podem afetar outros objetos."
+        },
+        "criterio_3": {
+          "peso": 3,
+          "criterio": "Discute a importância da interação entre objetos para a eficiência do sistema."
+        }
+      },
+      "pagina_origem": 2,
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 15
+      }
+    },
+    {
+      "numero": 16,
+      "nivel_bloom": "Analisar",
+      "enunciado": "Considere a classe abaixo:\n\npublic class Carro {\n    private String cor;\n    private int velocidade;\n    public Carro(String cor, int velocidade) {\n        this.cor = cor;\n        this.velocidade = velocidade;\n    }\n}\n\nQual é o propósito do construtor nessa classe?",
+      "alternativas": {
+        "A": "Iniciar a execução do programa",
+        "B": "Definir como os atributos do objeto são inicializados",
+        "C": "Executar ações do objeto",
+        "D": "Criar uma instância da classe",
+        "E": "Definir o tipo de retorno da classe"
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "O construtor é responsável por inicializar os atributos do objeto, nesse caso, a cor e a velocidade.",
+        "erro_A": "O construtor não inicia a execução do programa, mas sim inicializa os atributos do objeto.",
+        "erro_C": "As ações do objeto são definidas nos métodos, não no construtor.",
+        "erro_D": "O construtor não cria uma instância da classe, mas sim inicializa os atributos de uma instância.",
+        "erro_E": "O construtor não define o tipo de retorno da classe, mas sim inicializa os atributos do objeto."
+      },
+      "pagina_origem": "Página 19",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "pedagogico_reflexivo",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Analisar",
+        "numero_global": 16
+      }
+    },
+    {
+      "numero": 17,
+      "nivel_bloom": "Lembrar",
+      "assertiva_I": "Em Programação Orientada a Objetos, os atributos (propriedades) e os métodos (comportamentos) são identificados como membros internos de uma classe.",
+      "assertiva_II": "PORQUE uma classe é definida como uma estrutura que encapsula exclusivamente variáveis declaradas internamente, mas fora de qualquer método, sendo esta sua única responsabilidade.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "C",
+      "pagina_origem": "5, 6",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeiro. O texto afirma explicitamente que 'atributos e métodos são membros internos de uma classe' (Página 5).",
+        "veredicto_II": "Falso. O texto afirma que as classes 'Encapsulam propriedades (atributos) e comportamentos (métodos)' (Página 5). A assertiva erra ao afirmar que a classe encapsula 'exclusivamente variáveis' e que esta é sua 'única responsabilidade', ignorando os métodos.",
+        "relacao_causal": "Falso. Uma vez que a assertiva II é falsa, ela não pode justificar a assertiva I.",
+        "justificativa_final": "A assertiva I define corretamente os componentes de uma classe conforme o texto. A assertiva II apresenta uma definição incorreta e incompleta, pois restringe o papel da classe a apenas encapsular atributos, contradizendo a informação de que ela também encapsula métodos (comportamentos).",
+        "armadilha_dos_distratores": "A principal armadilha está na assertiva II, que descreve corretamente o que é um atributo ('variáveis declaradas dentro da classe, mas fora de qualquer método' - Página 6), mas usa essa descrição parcial para criar uma definição geral incorreta para a classe, induzindo o estudante a erro se ele não se lembrar que os métodos também são membros essenciais."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "pedagogico_reflexivo",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 17
+      }
+    },
+    {
+      "numero": 18,
+      "nivel_bloom": "Compreender",
+      "cenario": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o software em torno de objetos, que são instâncias de classes. Cada objeto possui atributos (ou propriedades) que representam suas características e métodos (ou comportamentos) que definem suas ações. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor' e 'modelo', e métodos como 'acelerar' e 'frear'.",
+      "questao": "Explique o conceito de Programação Orientada a Objetos, destacando a importância dos objetos, atributos e métodos na construção de software.",
+      "pontos_obrigatorios": [
+        "Definir o que é Programação Orientada a Objetos e seu propósito.",
+        "Descrever a função dos objetos e como eles se relacionam com classes.",
+        "Explicar a importância dos atributos e métodos na definição do comportamento e características dos objetos."
+      ],
+      "gabarito_referencia": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o desenvolvimento de software em torno de objetos, que são instâncias de classes. Os objetos representam entidades do mundo real e possuem atributos, que são variáveis que armazenam suas características, e métodos, que são funções que definem suas ações. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor' e 'modelo', e métodos como 'acelerar' e 'frear'. Essa abordagem permite uma melhor organização do código, facilitando a manutenção e a reutilização, além de refletir melhor a realidade ao modelar sistemas complexos.",
+      "rubrica": {
+        "definicao_do_conceito": {
+          "peso": 3,
+          "criterio": "Define claramente o que é Programação Orientada a Objetos e seu propósito."
+        },
+        "descricao_dos_objetos": {
+          "peso": 3,
+          "criterio": "Descreve adequadamente a função dos objetos e sua relação com classes."
+        },
+        "importancia_atributos_metodos": {
+          "peso": 4,
+          "criterio": "Explica a importância dos atributos e métodos na definição do comportamento e características dos objetos."
+        }
+      },
+      "pagina_origem": "N/A",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "pedagogico_reflexivo",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Compreender",
+        "numero_global": 18
+      }
+    },
+    {
+      "numero": 19,
+      "nivel_bloom": "Aplicar",
+      "enunciado": "Considere a classe `Carro` com atributos `cor` e `marca` e método `ligar`. Qual é o papel do construtor nessa classe?",
+      "alternativas": {
+        "A": "O construtor é responsável por inicializar os atributos da classe.",
+        "B": "O construtor é um método que permite executar ações no objeto.",
+        "C": "O construtor é um tipo de atributo que armazena informações sobre o objeto.",
+        "D": "O construtor é um método que não possui tipo de retorno e é gerado automaticamente pelo compilador.",
+        "E": "O construtor é um método que permite criar novas instâncias da classe."
+      },
+      "resposta_correta": "D",
+      "explicacao": {
+        "fundamentacao": "O construtor é um método especial que é chamado quando uma nova instância da classe é criada. Ele é responsável por inicializar os atributos da classe e é gerado automaticamente pelo compilador se não for definido explicitamente.",
+        "erro_A": "O construtor não é responsável por inicializar os atributos da classe, mas sim pelo seu inicializador.",
+        "erro_B": "O construtor não é um método que permite executar ações no objeto, mas sim um método que inicializa os atributos da classe.",
+        "erro_C": "O construtor não é um tipo de atributo que armazena informações sobre o objeto, mas sim um método que inicializa os atributos da classe.",
+        "erro_E": "O construtor não é um método que permite criar novas instâncias da classe, mas sim um método que é chamado quando uma nova instância da classe é criada."
+      },
+      "pagina_origem": "19",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "academico_rigoroso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 19
+      }
+    },
+    {
+      "numero": 20,
+      "nivel_bloom": "Analisar",
+      "assertiva_I": "Em Programação Orientada a Objetos, a capacidade de um objeto, como um 'carro', de executar uma ação, como 'acelerar', é determinada pela definição de métodos em sua classe correspondente.",
+      "assertiva_II": "PORQUE as classes são projetadas para encapsular os comportamentos (métodos) e as propriedades (atributos) de um objeto, sendo os métodos os membros internos que correspondem às ações que o objeto pode realizar.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3, 5, 6",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. O texto estabelece que objetos executam ações (página 3: 'Cada um destes objetos tem a capacidade de executar ações... Acelerar...') e que os métodos de uma classe correspondem aos seus comportamentos (página 6: 'Métodos (ou comportamentos) São métodos internos da classe que correspondem a comportamentos associados à classe'). A assertiva conecta corretamente a ação do objeto ('acelerar') à definição do método na classe.",
+        "veredicto_II": "Verdadeira. O texto afirma explicitamente que as classes 'Encapsulam propriedades (atributos) e comportamentos (métodos)' (página 5) e que os métodos são 'comportamentos associados à classe' (página 6). A assertiva descreve corretamente a função da classe como um encapsulador de atributos e métodos, que definem as ações.",
+        "relacao_causal": "Verdadeira. A segunda assertiva justifica a primeira ao explicar o mecanismo fundamental da orientação a objetos: a classe serve como um molde que define os comportamentos (métodos). Portanto, a capacidade de um objeto executar uma ação deriva diretamente do fato de que sua classe encapsula e define essa ação como um método.",
+        "justificativa_final": "A alternativa A está correta porque ambas as assertivas são verdadeiras e a segunda explica a primeira. A capacidade de um objeto realizar uma ação ('acelerar') é uma consequência direta do design da sua classe, que encapsula essa ação na forma de um método, conforme descrito nos conceitos de encapsulamento e responsabilidades de uma classe.",
+        "armadilha_dos_distratores": "A alternativa B seria incorreta porque a relação causal é direta e fundamental. A alternativa C seria incorreta porque a assertiva II é verdadeira, conforme a definição de classe na página 5. A alternativa D seria incorreta porque a assertiva I é verdadeira. O erro técnico comum que esta questão avalia é a confusão entre atributos (características, estado) e métodos (ações, comportamentos), levando o estudante a não reconhecer que as ações de um objeto são definidas pelos métodos da sua classe."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Analisar",
+        "numero_global": 20
+      }
+    },
+    {
+      "numero": 21,
+      "nivel_bloom": "Compreender",
+      "cenario": "A Programação Orientada a Objetos (POO) é um paradigma que organiza o software em torno de objetos, que são instâncias de classes. Cada objeto possui atributos (ou propriedades) e métodos (ou comportamentos) que definem suas características e ações. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor' e 'modelo', e métodos como 'acelerar' e 'frear'.",
+      "questao": "Explique os conceitos de classe e objeto na Programação Orientada a Objetos, destacando a relação entre eles e a importância dos atributos e métodos.",
+      "pontos_obrigatorios": [
+        "Definir o que é uma classe e um objeto, explicando a relação entre ambos.",
+        "Descrever a função dos atributos e como eles caracterizam os objetos.",
+        "Explicar o papel dos métodos e como eles permitem que os objetos realizem ações."
+      ],
+      "gabarito_referencia": "Uma classe é uma estrutura que define um tipo de objeto, servindo como um molde para criar instâncias desse tipo. Um objeto é uma instância de uma classe, que possui suas próprias características e comportamentos. Os atributos são variáveis que armazenam informações sobre o objeto, como 'cor' e 'modelo' em um objeto 'Carro'. Já os métodos são funções que definem as ações que o objeto pode realizar, como 'acelerar' e 'frear'. Essa organização permite um desenvolvimento de software mais modular e reutilizável, facilitando a manutenção e a escalabilidade do código.",
+      "rubrica": {
+        "definicao_classe_objeto": {
+          "peso": 3,
+          "criterio": "Define corretamente classe e objeto, explicando sua relação."
+        },
+        "descricao_atributos": {
+          "peso": 3,
+          "criterio": "Descreve a função dos atributos e como caracterizam os objetos."
+        },
+        "explicacao_metodos": {
+          "peso": 4,
+          "criterio": "Explica o papel dos métodos e como permitem ações dos objetos."
+        }
+      },
+      "pagina_origem": "N/A",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 21
+      }
+    },
+    {
+      "numero": 22,
+      "nivel_bloom": "Compreender",
+      "enunciado": "Considere a classe abaixo:\n\nclass Carro {\n    private String cor;\n    private int velocidade;\n    public void acelerar() {\n        velocidade += 10;\n    }\n}\n\nQual é a característica desse código em relação à estrutura da classe?",
+      "alternativas": {
+        "A": "O código define um construtor para inicializar os atributos da classe.",
+        "B": "O código encapsula propriedades e comportamentos da classe.",
+        "C": "O código define um método estático para acessar os atributos da classe.",
+        "D": "O código utiliza herança para estender a classe Carro.",
+        "E": "O código define um atributo estático para armazenar a velocidade do carro."
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "O código encapsula os atributos (cor e velocidade) e comportamentos (acelerar) da classe Carro, o que é uma característica da estrutura da classe.",
+        "erro_A": "O código não define um construtor para inicializar os atributos da classe.",
+        "erro_C": "O método acelerar não é estático, pois acessa os atributos da instância.",
+        "erro_D": "O código não utiliza herança para estender a classe Carro.",
+        "erro_E": "O atributo velocidade não é estático, pois é acessado pela instância."
+      },
+      "pagina_origem": "Página 5",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Compreender",
+        "numero_global": 22
+      }
+    },
+    {
+      "numero": 23,
+      "nivel_bloom": "Aplicar",
+      "assertiva_I": "Em um sistema de simulação de trânsito, um objeto que representa um veículo específico pode executar a ação de acelerar.",
+      "assertiva_II": "PORQUE, na Programação Orientada a Objetos, as classes encapsulam comportamentos, definidos como métodos, que correspondem às ações que os objetos daquela classe podem executar.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3, 5, 6",
+      "gabarito_comentado": {
+        "veredicto_I": "true. A assertiva aplica a analogia do texto, que afirma que objetos, como carros, têm a capacidade de executar ações. Citação (Página 3): 'Cada um destes objetos tem a capacidade de executar ações ○ Acelerar, correr, ligar, enviar mensagem'.",
+        "veredicto_II": "true. A assertiva descreve corretamente o conceito de métodos como comportamentos encapsulados em uma classe. Citação (Página 5): 'Encapsulam propriedades (atributos) e comportamentos (métodos)'. Citação (Página 6): 'Métodos (ou comportamentos) ○ São métodos internos da classe que correspondem a comportamentos associados à classe'.",
+        "relacao_causal": "true",
+        "justificativa_final": "A capacidade de um objeto executar uma ação (Assertiva I) é uma consequência direta do fato de que sua classe de origem define e encapsula essa ação como um método (comportamento), conforme explicado na Assertiva II. Portanto, a II justifica corretamente a I.",
+        "armadilha_dos_distratores": "A alternativa B induz ao erro ao sugerir que, embora ambas as assertivas sejam verdadeiras, não há uma relação de causa e efeito, o que é incorreto. A definição de métodos em uma classe é a razão fundamental pela qual um objeto pode executar uma ação. As alternativas C, D e E erram ao classificar como falsas as assertivas que são diretamente suportadas pelo texto."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 23
+      }
+    },
+    {
+      "numero": 24,
+      "nivel_bloom": "Analisar",
+      "cenario": "A Programação Orientada a Objetos (POO) é um paradigma que se baseia na criação de objetos, os quais possuem atributos e métodos. Os atributos representam as propriedades dos objetos, enquanto os métodos definem os comportamentos que esses objetos podem executar. Por exemplo, um objeto 'Carro' pode ter atributos como 'cor' e 'modelo', e métodos como 'acelerar' e 'frear'. Essa abordagem permite um desenvolvimento de software mais ágil e organizado, facilitando a manutenção e a escalabilidade do código.",
+      "questao": "Analise a importância da Programação Orientada a Objetos no desenvolvimento de software. Compare suas características com outros paradigmas de programação e discorra sobre como a POO contribui para a eficiência e a organização do código.",
+      "pontos_obrigatorios": [
+        "Identificar as características principais da POO, como encapsulamento, herança e polimorfismo.",
+        "Comparar a POO com pelo menos um outro paradigma de programação, como a programação procedural.",
+        "Discutir como a POO melhora a eficiência e a organização do código, citando exemplos práticos."
+      ],
+      "gabarito_referencia": "A Programação Orientada a Objetos (POO) é fundamental no desenvolvimento de software devido a suas características como encapsulamento, que permite esconder detalhes de implementação; herança, que possibilita a reutilização de código; e polimorfismo, que facilita a extensão de funcionalidades. Comparada à programação procedural, que se baseia em funções e procedimentos, a POO organiza o código em torno de objetos, tornando-o mais intuitivo e modular. Essa modularidade facilita a manutenção e a escalabilidade, pois alterações em um objeto não afetam diretamente outros, desde que as interfaces permaneçam inalteradas. Por exemplo, ao adicionar um novo método a uma classe, os objetos existentes podem continuar a funcionar sem necessidade de reescrever o código que os utiliza.",
+      "rubrica": {
+        "identificacao_das_caracteristicas": {
+          "peso": 3,
+          "criterio": "Nomeia corretamente as características da POO."
+        },
+        "comparacao_com_outros_paradigmas": {
+          "peso": 3,
+          "criterio": "Realiza uma comparação clara e precisa entre a POO e outro paradigma."
+        },
+        "discussao_sobre_eficiencia": {
+          "peso": 4,
+          "criterio": "Discute de forma fundamentada como a POO contribui para a eficiência e organização do código."
+        }
+      },
+      "pagina_origem": 2,
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Analisar",
+        "numero_global": 24
+      }
+    },
+    {
+      "numero": 25,
+      "nivel_bloom": "Lembrar",
+      "enunciado": "Considere a classe abaixo:\n\npublic class Carro {\n    private String cor;\n    private int velocidade;\n    public void acelerar() {\n        velocidade += 10;\n    }\n}\n\nQual é o tipo de membro da variável 'cor'?",
+      "alternativas": {
+        "A": "Membro interno",
+        "B": "Membro externo",
+        "C": "Atributo",
+        "D": "Método",
+        "E": "Construtor"
+      },
+      "resposta_correta": "C",
+      "explicacao": {
+        "fundamentacao": "A variável 'cor' é declarada dentro da classe, mas fora de qualquer método, portanto é um atributo.",
+        "erro_A": "Atributos são membros internos, mas não é o termo correto para descrever a variável 'cor'.",
+        "erro_B": "Membros externos são métodos ou atributos que estão fora da classe, o que não é o caso da variável 'cor'.",
+        "erro_D": "Métodos são comportamentos associados à classe, o que não é o caso da variável 'cor'.",
+        "erro_E": "Construtores são métodos que inicializam os atributos do objeto, o que não é o caso da variável 'cor'."
+      },
+      "pagina_origem": "Página 5",
+      "metadados_geracao": {
+        "documento_origem": "aula10.pdf",
+        "modelo_llm": "llama",
+        "persona": "pedagogico_reflexivo",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 25
+      }
+    },
+    {
+      "numero": 26,
+      "nivel_bloom": "Compreender",
+      "assertiva_I": "O método `verificarSituacao()` da classe `Aluno` é projetado para exibir diretamente o status de aprovação ou reprovação do aluno no console, sem retornar um valor específico para o código que o chamou.",
+      "assertiva_II": "PORQUE a lógica de decisão deste método depende de uma chamada interna ao método `calcularMedia()`, cujo resultado é então utilizado para verificar se a média atinge o valor mínimo de 7 para aprovação.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. O texto especifica: 'Crie um método verificarSituacao() que não retorna nada. Este método deve ... imprimir \"APROVADO\" ... e \"REPROVADO\" caso contrário.'",
+        "veredicto_II": "Verdadeira. O texto descreve o mecanismo interno do método: 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir \"APROVADO\" se a média for 7 ou superior'.",
+        "relacao_causal": "Verdadeira. A assertiva II explica precisamente o mecanismo pelo qual a assertiva I é implementada. A capacidade de `verificarSituacao()` de imprimir o status correto é uma consequência direta de sua chamada interna a `calcularMedia()` para obter o valor necessário para a decisão.",
+        "justificativa_final": "Ambas as assertivas estão corretas e a segunda justifica a primeira. A função do método `verificarSituacao()` (assertiva I) é cumprida através da colaboração interna com o método `calcularMedia()`, que fornece o dado essencial para a lógica condicional (assertiva II).",
+        "armadilha_dos_distratores": "A alternativa B poderia ser escolhida por um aluno que, embora reconheça a veracidade de ambas as afirmações, não compreende a relação de dependência e causalidade entre os métodos dentro de um mesmo objeto. A alternativa C seria escolhida se o aluno pensasse que `verificarSituacao` calcula a média por si só, sem chamar outro método. A alternativa D sugere um erro de interpretação sobre o que o método `verificarSituacao` faz (por exemplo, achar que ele retorna um booleano), mas um entendimento correto da responsabilidade de `calcularMedia`."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Compreender",
+        "numero_global": 27
+      }
+    },
+    {
+      "numero": 27,
+      "nivel_bloom": "Aplicar",
+      "cenario": "Crie uma classe chamada Produto com os atributos nome, preço e quantidade em estoque. Implemente um construtor que inicialize esses atributos e métodos para exibir informações do produto, calcular o valor total em estoque e adicionar ao estoque. Em seguida, crie uma classe de teste que instancie dois produtos, exiba suas informações, calcule o valor total de um deles e adicione mais itens ao estoque, exibindo as informações novamente.",
+      "questao": "Descreva como você implementaria a classe Produto e a classe de teste. Inclua a definição dos métodos e a lógica necessária para realizar as operações solicitadas. Explique também como você garantiria que os dados do produto fossem manipulados corretamente durante a execução do programa.",
+      "pontos_obrigatorios": [
+        "Definição clara da classe Produto com atributos e construtor.",
+        "Implementação dos métodos exibirInfo(), calcularValorTotalEmEstoque() e adicionarEstoque().",
+        "Criação da classe de teste com instância de produtos e chamada dos métodos, incluindo a lógica de atualização do estoque."
+      ],
+      "gabarito_referencia": "A classe Produto deve ser definida com os atributos nome, preço e quantidade em estoque, e um construtor que inicializa esses atributos. O método exibirInfo() deve imprimir os detalhes do produto, enquanto calcularValorTotalEmEstoque() deve retornar o produto do preço pela quantidade em estoque. O método adicionarEstoque(int quantidade) deve incrementar a quantidade em estoque. Na classe de teste, instanciamos dois objetos Produto, chamamos exibirInfo() para ambos, calculamos e imprimimos o valor total de um deles, e depois adicionamos itens ao estoque, chamando exibirInfo() novamente para mostrar a atualização. Para garantir a manipulação correta dos dados, é importante validar as entradas e assegurar que as operações de adição ao estoque não resultem em valores negativos.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Definição correta da classe Produto e seus atributos."
+        },
+        "criterio_2": {
+          "peso": 4,
+          "criterio": "Implementação adequada dos métodos e lógica de manipulação de dados."
+        },
+        "criterio_3": {
+          "peso": 3,
+          "criterio": "Criação da classe de teste com instâncias e chamadas de métodos, demonstrando a atualização do estoque."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 28
+      }
+    },
+    {
+      "numero": 28,
+      "nivel_bloom": "Analisar",
+      "enunciado": "Considere a classe Produto com os métodos abaixo:\n\npublic class Produto {\n    private String nome;\n    private double preco;\n    private int quantidade;\n\n    public Produto(String nome, double preco, int quantidade) {\n        this.nome = nome;\n        this.preco = preco;\n        this.quantidade = quantidade;\n    }\n\n    public void exibirInfo() {\n        System.out.println(\"Nome: \" + nome + \" Preço: \" + preco + \" Quantidade: \" + quantidade);\n    }\n\n    public double calcularValorTotalEmEstoque() {\n        return preco * quantidade;\n    }\n\n    public void adicionarEstoque(int quantidade) {\n        this.quantidade += quantidade;\n    }\n}\n\nQual é o problema com o método adicionarEstoque()?",
+      "alternativas": {
+        "A": "Não há problema, pois o método adiciona a quantidade informada ao estoque do produto.",
+        "B": "O método não atualiza o estoque do produto, pois não usa o this.",
+        "C": "O método não verifica se a quantidade adicionada é positiva.",
+        "D": "O método não verifica se a quantidade adicionada é um número inteiro.",
+        "E": "O método não atualiza o estoque do produto, pois não usa o +=."
+      },
+      "resposta_correta": "E",
+      "explicacao": {
+        "fundamentacao": "O método adicionarEstoque() não atualiza o estoque do produto, pois não usa o operador +=, que é necessário para atualizar o valor da variável quantidade.",
+        "erro_A": "O método não atualiza o estoque do produto, pois não usa o +=.",
+        "erro_B": "O método usa o this, que é necessário para acessar as variáveis da classe.",
+        "erro_C": "O método não verifica se a quantidade adicionada é positiva, mas isso não é um problema.",
+        "erro_D": "O método não verifica se a quantidade adicionada é um número inteiro, mas isso não é um problema."
+      },
+      "pagina_origem": "Página 2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Analisar",
+        "numero_global": 29
+      }
+    },
+    {
+      "numero": 29,
+      "nivel_bloom": "Lembrar",
+      "assertiva_I": "Na classe que representa um aluno, o método verificarSituacao() tem como responsabilidade imprimir no console a condição de 'APROVADO' ou 'REPROVADO'.",
+      "assertiva_II": "PORQUE a sua implementação invoca o método calcularMedia() e utiliza o valor retornado para avaliar se a média aritmética das notas é igual ou superior a 7.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. O texto especifica que o método verificarSituacao() deve 'imprimir \"APROVADO\" se a média for 7 ou superior, e \"REPROVADO\" caso contrário.'",
+        "veredicto_II": "Verdadeira. O texto instrui que 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir' a situação do aluno.",
+        "relacao_causal": "Verdadeira. A assertiva II descreve exatamente o mecanismo pelo qual a assertiva I é executada. A impressão da situação do aluno é uma consequência direta da avaliação da média obtida pelo método calcularMedia(), conforme descrito.",
+        "justificativa_final": "Ambas as assertivas estão corretas e alinhadas com a especificação do exercício. A segunda assertiva detalha a lógica de funcionamento que justifica o comportamento descrito na primeira, estabelecendo uma relação de causa e efeito direta.",
+        "armadilha_dos_distratores": "A alternativa B poderia ser escolhida caso o candidato considerasse as duas afirmações como fatos isolados, sem perceber que a segunda é a causa direta da primeira. As alternativas C, D e E erram ao julgar incorretamente a veracidade de uma ou de ambas as assertivas, que são claramente descritas no texto-base."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 30
+      }
+    },
+    {
+      "numero": 30,
+      "nivel_bloom": "Compreender",
+      "cenario": "Uma classe chamada Produto foi criada para representar produtos em uma loja, contendo atributos como nome, preço e quantidade em estoque. A classe possui métodos para exibir informações do produto, calcular o valor total em estoque e adicionar mais itens ao estoque. Além disso, uma classe Aluno foi desenvolvida, com atributos para nome, matrícula e notas, incluindo métodos para calcular a média das notas e verificar a situação do aluno com base nessa média. Ambas as classes devem ser testadas em um método main, onde instâncias são criadas e métodos são chamados para demonstrar suas funcionalidades.",
+      "questao": "Explique a importância da encapsulação e da modularidade na implementação das classes Produto e Aluno, destacando como essas práticas contribuem para a manutenção e a legibilidade do código.",
+      "pontos_obrigatorios": [
+        "Definir encapsulação e modularidade, explicando seus conceitos.",
+        "Descrever como a encapsulação é aplicada nas classes Produto e Aluno, mencionando a proteção dos atributos.",
+        "Discutir como a modularidade facilita a manutenção do código e a reutilização das classes em diferentes contextos."
+      ],
+      "gabarito_referencia": "A encapsulação é um princípio da programação orientada a objetos que visa proteger os dados de uma classe, permitindo acesso controlado através de métodos. Nas classes Produto e Aluno, a encapsulação é aplicada ao definir atributos privados e fornecer métodos públicos para interagir com esses dados, garantindo que a integridade dos dados seja mantida. A modularidade, por sua vez, refere-se à divisão do código em partes menores e independentes, facilitando a manutenção e a reutilização. Ao criar classes separadas para Produto e Aluno, o código se torna mais organizado e legível, permitindo que desenvolvedores possam entender e modificar partes específicas sem afetar o sistema como um todo.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Define corretamente os conceitos de encapsulação e modularidade."
+        },
+        "criterio_2": {
+          "peso": 4,
+          "criterio": "Descreve como a encapsulação é aplicada nas classes, com exemplos claros."
+        },
+        "criterio_3": {
+          "peso": 3,
+          "criterio": "Discute a importância da modularidade na manutenção e reutilização do código."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Compreender",
+        "numero_global": 31
+      }
+    },
+    {
+      "numero": 31,
+      "nivel_bloom": "Analisar",
+      "assertiva_I": "Ao comparar o design dos métodos `calcularValorTotalEmEstoque` da classe `Produto` e `verificarSituacao` da classe `Aluno`, nota-se que o primeiro é projetado para retornar um valor numérico que pode ser utilizado por outro trecho de código, enquanto o segundo executa uma ação de impressão no console sem retornar um valor.",
+      "assertiva_II": "Essa distinção de design se justifica PORQUE o método `verificarSituacao`, ao invocar `calcularMedia` internamente, demonstra uma melhor aplicação do princípio de separação de responsabilidades, onde a lógica de negócio (cálculo) é mais desacoplada da sua apresentação (impressão) do que no método da classe `Produto`.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "C",
+      "pagina_origem": "2, 3",
+      "gabarito_comentado": {
+        "veredicto_I": "True. O texto especifica que `calcularValorTotalEmEstoque()` 'retorna um double', enquanto `verificarSituacao()` 'não retorna nada' e deve 'imprimir \"APROVADO\" ... ou \"REPROVADO\"'. A assertiva descreve corretamente essa diferença funcional.",
+        "veredicto_II": "False. A assertiva faz uma análise incorreta sobre a separação de responsabilidades. O método `calcularValorTotalEmEstoque` demonstra uma *melhor* separação, pois apenas calcula e retorna o valor, deixando a responsabilidade da exibição para o código que o chama. O método `verificarSituacao` *acopla* a lógica de verificação com a lógica de apresentação (impressão no console), o que é considerado uma prática de menor coesão.",
+        "relacao_causal": "False. A justificativa apresentada na assertiva II é conceitualmente incorreta e, portanto, não pode justificar a observação feita na assertiva I.",
+        "justificativa_final": "A assertiva I descreve com precisão a diferença de implementação entre os dois métodos, conforme solicitado nos exercícios. No entanto, a assertiva II erra ao avaliar qual dos dois métodos aplica melhor o princípio de separação de responsabilidades. O método da classe `Produto` é superior nesse quesito, pois sua única responsabilidade é calcular e retornar um dado, tornando-o mais reutilizável e desacoplado da interface com o usuário.",
+        "armadilha_dos_distratores": "A principal armadilha está em confundir a delegação de uma tarefa (chamar `calcularMedia`) com uma boa separação de responsabilidades no geral. O aluno pode reconhecer que chamar outro método é uma boa prática e, por isso, julgar a assertiva II como verdadeira, sem perceber que o acoplamento com a impressão no console invalida a conclusão de que o design é 'melhor' que o do método `calcularValorTotalEmEstoque`."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "pedagogico_reflexivo",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Analisar",
+        "numero_global": 33
+      }
+    },
+    {
+      "numero": 32,
+      "nivel_bloom": "Avaliar",
+      "cenario": "Crie uma classe chamada Produto com os atributos nome, preço e quantidade total em estoque. Implemente um construtor que inicialize esses atributos e crie métodos para exibir informações do produto, calcular o valor total em estoque e adicionar ao estoque. Em seguida, crie uma classe de teste que instancie dois produtos, exiba suas informações, calcule o valor total de um deles e adicione mais itens ao estoque, exibindo as informações atualizadas.",
+      "questao": "Avalie a implementação da classe Produto e da classe de teste. Identifique possíveis melhorias na estrutura do código, considerando princípios de programação orientada a objetos, como encapsulamento e reutilização de código. Justifique suas sugestões.",
+      "pontos_obrigatorios": [
+        "Identificar a necessidade de encapsulamento dos atributos da classe Produto.",
+        "Sugerir a implementação de métodos adicionais que possam aumentar a reutilização do código.",
+        "Justificar como as melhorias propostas podem impactar a manutenção e a legibilidade do código."
+      ],
+      "gabarito_referencia": "A implementação da classe Produto pode ser melhorada através do encapsulamento dos atributos, utilizando modificadores de acesso como 'private' e fornecendo métodos 'getters' e 'setters'. Além disso, poderia ser útil implementar um método para atualizar o preço do produto, aumentando a reutilização do código. Essas melhorias impactariam positivamente a manutenção e a legibilidade, pois tornariam a classe mais segura e flexível para futuras alterações.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 4,
+          "criterio": "Nomeia corretamente as melhorias relacionadas ao encapsulamento e justifica sua importância."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Sugere métodos adicionais que aumentem a reutilização do código e explica sua relevância."
+        },
+        "criterio_3": {
+          "peso": 3,
+          "criterio": "Justifica como as melhorias propostas impactam a manutenção e legibilidade do código."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "pedagogico_reflexivo",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 34
+      }
+    },
+    {
+      "numero": 33,
+      "nivel_bloom": "Compreender",
+      "enunciado": "Considere a classe Aluno abaixo:\n\npublic class Aluno {\n    private String nome;\n    private String matricula;\n    private double nota1;\n    private double nota2;\n    private double notaTrabalho;\n\n    public Aluno(String nome, String matricula, double nota1, double nota2, double notaTrabalho) {\n        this.nome = nome;\n        this.matricula = matricula;\n        this.nota1 = nota1;\n        this.nota2 = nota2;\n        this.notaTrabalho = notaTrabalho;\n    }\n\n    public double calcularMedia() {\n        return (nota1 + nota2 + notaTrabalho) / 3;\n    }\n\n    public void verificarSituacao() {\n        double media = calcularMedia();\n        if (media >= 7) {\n            System.out.println(\"APROVADO\");\n        } else {\n            System.out.println(\"REPROVADO\");\n        }\n    }\n}\n\nQual é o objetivo do método verificarSituacao()?",
+      "alternativas": {
+        "A": "Calcular a média das notas e imprimir 'APROVADO' se a média for 7 ou superior.",
+        "B": "Imprimir a média das notas e 'APROVADO' se a média for 7 ou superior.",
+        "C": "Calcular a média das notas e imprimir 'REPROVADO' se a média for 7 ou superior.",
+        "D": "Imprimir a média das notas e 'REPROVADO' se a média for 7 ou superior.",
+        "E": "Calcular a média das notas e verificar se o aluno está aprovado ou reprovado."
+      },
+      "resposta_correta": "A",
+      "explicacao": {
+        "fundamentacao": "O método verificarSituacao() calcula a média das notas usando o método calcularMedia() e, com base no resultado, imprime 'APROVADO' se a média for 7 ou superior.",
+        "erro_B": "O método verificarSituacao() não imprime a média das notas.",
+        "erro_C": "O método verificarSituacao() imprime 'APROVADO' se a média for 7 ou superior, não 'REPROVADO'.",
+        "erro_D": "O método verificarSituacao() imprime 'APROVADO' se a média for 7 ou superior, não 'REPROVADO'.",
+        "erro_E": "O método verificarSituacao() não calcula a média das notas para verificar se o aluno está aprovado ou reprovado."
+      },
+      "pagina_origem": "Página 3",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "llama",
+        "persona": "academico_rigoroso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Compreender",
+        "numero_global": 35
+      }
+    },
+    {
+      "numero": 34,
+      "nivel_bloom": "Aplicar",
+      "assertiva_I": "Ao aplicar o design da classe `Aluno` conforme especificado, o método `verificarSituacao()` pode ser implementado para imprimir o status 'APROVADO' ou 'REPROVADO' sem a necessidade de receber as notas ou a média final como parâmetros em sua assinatura.",
+      "assertiva_II": "PORQUE, como um método de instância, `verificarSituacao()` pode invocar diretamente o método `calcularMedia()` do mesmo objeto para obter o resultado do cálculo e, com base nele, executar sua lógica condicional.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "True. O texto especifica a criação de um método `verificarSituacao()` que não retorna nada ('que não retorna nada'), o que implica que ele opera com os dados internos do objeto, não necessitando de parâmetros externos para sua função principal.",
+        "veredicto_II": "True. O texto instrui explicitamente que o método `verificarSituacao()` deve invocar o método `calcularMedia()` para obter o valor necessário: 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir...'",
+        "relacao_causal": "True. A razão pela qual `verificarSituacao()` não precisa de parâmetros externos para funcionar é precisamente porque ele pode (e deve, segundo a especificação) utilizar outro método do mesmo objeto (`calcularMedia()`) para obter a informação de que necessita. A capacidade de um método de instância chamar outro é o mecanismo que permite a implementação descrita na assertiva I.",
+        "justificativa_final": "A assertiva I está correta ao descrever uma aplicação prática do design proposto, onde o método `verificarSituacao()` não requer parâmetros. A assertiva II também está correta e fornece a justificativa técnica exata para a I: a comunicação interna entre métodos do mesmo objeto. Um método de instância tem acesso a outros membros (métodos e atributos) da mesma instância, permitindo que `verificarSituacao()` chame `calcularMedia()` para obter a média e então tomar uma decisão.",
+        "armadilha_dos_distratores": "B) O erro é não reconhecer a relação causal direta. A capacidade de um método chamar outro na mesma instância é a *razão* fundamental pela qual o primeiro método não precisa de parâmetros que representem dados já contidos no objeto. C) O erro é considerar a assertiva II falsa, pois o texto de contexto é explícito ao instruir que `verificarSituacao()` deve chamar `calcularMedia()`. D) O erro é considerar a assertiva I falsa; é uma prática comum e correta em OOP que métodos operem sobre o estado do objeto sem necessitar de parâmetros que já são atributos da classe. E) O erro é considerar ambas as assertivas falsas, ignorando as especificações diretas do exercício proposto no texto."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 36
+      }
+    },
+    {
+      "numero": 35,
+      "nivel_bloom": "Analisar",
+      "cenario": "Crie uma classe chamada Produto com os atributos nome, preço e quantidade em estoque. Implemente um construtor que inicialize esses atributos e métodos para exibir informações do produto, calcular o valor total em estoque e adicionar ao estoque. Em seguida, crie uma classe Aluno com atributos nome, matrícula, nota1, nota2 e notaTrabalho, incluindo um construtor e métodos para calcular a média e verificar a situação do aluno. Instancie objetos de ambas as classes e demonstre suas funcionalidades.",
+      "questao": "Analise as implementações das classes Produto e Aluno. Compare as abordagens utilizadas para a manipulação de dados e a lógica de negócios em cada classe. Quais são as semelhanças e diferenças nos métodos implementados e como isso reflete na estrutura de cada classe?",
+      "pontos_obrigatorios": [
+        "Identificar e descrever os métodos e atributos de cada classe.",
+        "Comparar a lógica de manipulação de dados entre as classes Produto e Aluno.",
+        "Discutir como as implementações refletem princípios de programação orientada a objetos, como encapsulamento e abstração."
+      ],
+      "gabarito_referencia": "As classes Produto e Aluno possuem métodos e atributos que refletem suas respectivas responsabilidades. A classe Produto tem métodos para exibir informações e manipular o estoque, enquanto a classe Aluno foca em calcular a média e verificar a situação do aluno. Ambos utilizam construtores para inicializar seus dados. A principal semelhança é o uso de métodos para manipulação de dados, mas a diferença está na lógica de negócios: Produto lida com quantidades e valores, enquanto Aluno lida com notas e aprovação. Ambas as implementações demonstram encapsulamento, pois os dados são acessados e manipulados através de métodos, promovendo uma boa prática de programação orientada a objetos.",
+      "rubrica": {
+        "identificacao_dos_metodos": {
+          "peso": 3,
+          "criterio": "Nomeia e descreve corretamente os métodos e atributos de cada classe."
+        },
+        "comparacao_da_logica": {
+          "peso": 4,
+          "criterio": "Compara de forma clara e precisa a lógica de manipulação de dados entre as classes."
+        },
+        "discussao_dos_principios": {
+          "peso": 3,
+          "criterio": "Discute como as implementações refletem princípios de programação orientada a objetos."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Analisar",
+        "numero_global": 37
+      }
+    },
+    {
+      "numero": 36,
+      "nivel_bloom": "Lembrar",
+      "enunciado": "Considere a classe Produto abaixo:\n\nclass Produto {\n    private String nome;\n    private double preco;\n    private int quantidade;\n\n    public Produto(String nome, double preco, int quantidade) {\n        this.nome = nome;\n        this.preco = preco;\n        this.quantidade = quantidade;\n    }\n\n    public void exibirInfo() {\n        System.out.println(\"Nome: \" + nome + \" Preço: \" + preco + \" Quantidade: \" + quantidade);\n    }\n\n    public double calcularValorTotalEmEstoque() {\n        return preco * quantidade;\n    }\n\n    public void adicionarEstoque(int quantidade) {\n        this.quantidade += quantidade;\n    }\n}\n\nQual é o método responsável por calcular o valor total do produto em estoque?",
+      "alternativas": {
+        "A": "exibirInfo()",
+        "B": "calcularValorTotalEmEstoque()",
+        "C": "adicionarEstoque()",
+        "D": "construtor",
+        "E": "método main"
+      },
+      "resposta_correta": "B",
+      "explicacao": {
+        "fundamentacao": "O método calcularValorTotalEmEstoque() é responsável por calcular e retornar o valor total do produto em estoque, multiplicando o preço pelo número de unidades em estoque.",
+        "erro_A": "O método exibirInfo() imprime as informações do produto, mas não calcula o valor total em estoque.",
+        "erro_C": "O método adicionarEstoque() adiciona unidades ao estoque, mas não calcula o valor total em estoque.",
+        "erro_D": "O construtor inicializa os atributos do produto, mas não calcula o valor total em estoque.",
+        "erro_E": "O método main é responsável por chamar os métodos, mas não calcula o valor total em estoque."
+      },
+      "pagina_origem": "Página 2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 38
+      }
+    },
+    {
+      "numero": 37,
+      "nivel_bloom": "Compreender",
+      "assertiva_I": "Na classe `Aluno`, o método `verificarSituacao` é responsável por exibir diretamente no console o status de 'APROVADO' ou 'REPROVADO' do estudante, sem retornar qualquer valor.",
+      "assertiva_II": "PORQUE sua implementação depende do resultado retornado por outro método da mesma classe, o `calcularMedia`, para determinar qual mensagem deve ser impressa.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeira. O texto especifica que o método `verificarSituacao()` 'não retorna nada' e deve 'imprimir \"APROVADO\" se a média for 7 ou superior, e \"REPROVADO\" caso contrário.' (Página 3).",
+        "veredicto_II": "Verdadeira. A descrição do método `verificarSituacao()` indica explicitamente que 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir...' (Página 3).",
+        "relacao_causal": "true",
+        "justificativa_final": "Ambas as assertivas estão corretas e a segunda justifica a primeira. O método `verificarSituacao` (Assertiva I) funciona exatamente como descrito na Assertiva II, ou seja, chamando o método `calcularMedia` para obter a média e, a partir dela, definir o status do aluno. A relação de causa e efeito é direta e está explícita no texto.",
+        "armadilha_dos_distratores": "A alternativa B poderia ser escolhida se o candidato, embora reconhecendo a veracidade de ambas as assertivas, não percebesse a relação de dependência funcional direta como uma justificativa causal. A alternativa C seria marcada por quem interpretasse que o método `verificarSituacao` realiza o cálculo da média internamente, sem depender de outro método."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Compreender",
+        "numero_global": 39
+      }
+    },
+    {
+      "numero": 38,
+      "nivel_bloom": "Aplicar",
+      "cenario": "Você foi solicitado a implementar um sistema de gerenciamento de produtos e alunos em uma loja. Para isso, deve criar duas classes: uma para representar um produto, com atributos como nome, preço e quantidade em estoque, e outra para representar um aluno, com atributos como nome, matrícula e notas. Ambas as classes devem incluir métodos que realizem operações específicas, como exibir informações e calcular médias. Implemente as classes conforme as especificações dadas e crie uma classe de teste para demonstrar seu funcionamento.",
+      "questao": "Descreva como você implementaria as classes Produto e Aluno, incluindo os métodos necessários. Explique a lógica por trás de cada método e como você testaria a funcionalidade das classes criadas.",
+      "pontos_obrigatorios": [
+        "Descrever a estrutura da classe Produto, incluindo atributos e métodos, e a lógica de cada método.",
+        "Descrever a estrutura da classe Aluno, incluindo atributos e métodos, e a lógica de cada método.",
+        "Explicar como a classe de teste seria implementada para instanciar objetos e chamar os métodos, demonstrando a funcionalidade."
+      ],
+      "gabarito_referencia": "A classe Produto deve conter atributos como nome, preço e quantidade em estoque, com métodos como exibirInfo() para imprimir as informações do produto, calcularValorTotalEmEstoque() para calcular o valor total em estoque e adicionarEstoque(int quantidade) para adicionar itens ao estoque. A classe Aluno deve ter atributos como nome, matrícula e notas, com métodos como calcularMedia() para calcular a média das notas e verificarSituacao() para imprimir se o aluno foi aprovado ou reprovado. A classe de teste deve instanciar pelo menos dois produtos e dois alunos, chamando os métodos apropriados para demonstrar a funcionalidade das classes.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Descreve corretamente a estrutura e a lógica da classe Produto."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Descreve corretamente a estrutura e a lógica da classe Aluno."
+        },
+        "criterio_3": {
+          "peso": 4,
+          "criterio": "Explica de forma clara como a classe de teste será implementada e como as funcionalidades serão demonstradas."
+        }
+      },
+      "pagina_origem": 2,
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 40
+      }
+    },
+    {
+      "numero": 39,
+      "nivel_bloom": "Lembrar",
+      "assertiva_I": "Conforme a especificação do exercício sobre a classe Aluno, o método verificarSituacao() é projetado para não retornar nenhum valor ao código que o invoca.",
+      "assertiva_II": "PORQUE este método deve invocar internamente o método calcularMedia() e, com base no resultado, sua única responsabilidade é imprimir uma string ('APROVADO' ou 'REPROVADO') no console.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "true. O texto afirma explicitamente: 'Crie um método verificarSituacao() que não retorna nada.'",
+        "veredicto_II": "true. O texto descreve a funcionalidade do método da seguinte forma: 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir \"APROVADO\" se a média for 7 ou superior, e \"REPROVADO\" caso contrário.'",
+        "relacao_causal": "true",
+        "justificativa_final": "A assertiva I está correta ao identificar que o método não possui retorno. A assertiva II explica corretamente o porquê: a função do método é executar uma ação de efeito colateral (imprimir no console), não computar e devolver um valor. Em linguagens como Java, métodos que executam ações sem retornar dados são declarados com o tipo de retorno `void`. Portanto, a II é a justificativa técnica correta para a I.",
+        "armadilha_dos_distratores": "A alternativa B é um distrator comum para quem entende que ambas as afirmações são verdadeiras, mas não consegue conectar o conceito de 'não retornar valor' (void) com a função de 'apenas imprimir na tela'. As alternativas C, D e E são incorretas porque ambas as assertivas são factualmente verdadeiras com base no texto fornecido."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "pedagogico_reflexivo",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 42
+      }
+    },
+    {
+      "numero": 40,
+      "nivel_bloom": "Compreender",
+      "cenario": "Crie uma classe para representar um produto de uma loja. Atributos: nome, preço e quantidade total estoque. Crie um construtor para a classe Produto que receba como parâmetros o nome, o preço e a quantidade inicial em estoque. Crie um método exibirInfo() que imprime no console todas as informações do produto. Crie um método calcularValorTotalEmEstoque() que retorna um double. Este método deve calcular e retornar o valor total do produto em estoque (preço * quantidade). Crie um método adicionarEstoque(int quantidade) que adiciona a quantidade informada ao estoque do produto. Criar uma Classe de Teste com o método main. Dentro do main, instancie (crie) pelo menos dois objetos diferentes da classe Produto. Para cada produto, chame o método exibirInfo(). Calcule e imprima o valor total em estoque de um dos produtos. Adicione mais itens ao estoque de um dos produtos e exiba as informações novamente para ver a atualização.",
+      "questao": "Explique como a implementação da classe Produto e seus métodos contribuem para a gestão do estoque de uma loja. Em sua resposta, descreva a funcionalidade de cada método e a importância de cada atributo na representação do produto.",
+      "pontos_obrigatorios": [
+        "Descrever a função do construtor e como ele inicializa os atributos da classe Produto.",
+        "Explicar a funcionalidade do método exibirInfo() e sua importância para a visualização dos dados do produto.",
+        "Analisar o método calcularValorTotalEmEstoque() e discutir como ele auxilia na gestão financeira do estoque."
+      ],
+      "gabarito_referencia": "A classe Produto é fundamental para a gestão do estoque, pois seus atributos (nome, preço e quantidade) permitem representar cada item de forma clara. O construtor inicializa esses atributos, garantindo que cada produto tenha informações completas desde sua criação. O método exibirInfo() é crucial, pois permite que o usuário visualize rapidamente as informações do produto, facilitando a tomada de decisões. Já o método calcularValorTotalEmEstoque() é essencial para a gestão financeira, pois fornece uma visão clara do valor total que o estoque representa, permitindo melhor planejamento e controle financeiro.",
+      "rubrica": {
+        "criterio_1": {
+          "peso": 3,
+          "criterio": "Descreve corretamente a função do construtor e a inicialização dos atributos."
+        },
+        "criterio_2": {
+          "peso": 3,
+          "criterio": "Explica a importância do método exibirInfo() para a visualização dos dados do produto."
+        },
+        "criterio_3": {
+          "peso": 4,
+          "criterio": "Analisa a função do método calcularValorTotalEmEstoque() na gestão financeira do estoque."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "pedagogico_reflexivo",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Compreender",
+        "numero_global": 43
+      }
+    },
+    {
+      "numero": 41,
+      "nivel_bloom": "Analisar",
+      "assertiva_I": "Na classe `Aluno`, a responsabilidade de calcular a média do aluno está separada da responsabilidade de exibir a sua situação de aprovação, sendo implementadas em métodos distintos (`calcularMedia` e `verificarSituacao`, respectivamente).",
+      "assertiva_II": "PORQUE essa separação de responsabilidades permite que o método `calcularMedia` seja reutilizado em outros contextos que necessitem apenas do valor da média, sem acoplar o cálculo à ação de imprimir uma mensagem no console.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "true. O texto instrui a criação de dois métodos distintos: 'Crie um método calcularMedia() que retorna um double...' e 'Crie um método verificarSituacao() que não retorna nada. Este método deve chamar o calcularMedia()...'. Isso confirma a separação de responsabilidades.",
+        "veredicto_II": "true. A justificativa descreve um princípio fundamental de design de software (separação de interesses/responsabilidade única) que promove baixo acoplamento e alta coesão, resultando em código mais reutilizável e de fácil manutenção.",
+        "relacao_causal": "true. A razão para implementar a lógica de cálculo em um método (`calcularMedia`) e a lógica de apresentação em outro (`verificarSituacao`) é precisamente para desacoplar o cálculo da sua exibição, permitindo que o valor da média possa ser usado para outros fins sem a necessidade de imprimir a situação do aluno. Portanto, a II é a justificativa correta para a I.",
+        "justificativa_final": "A questão avalia a capacidade de analisar o design de uma classe e compreender os princípios de engenharia de software subjacentes. A assertiva I descreve corretamente a implementação solicitada no exercício, e a assertiva II fornece a justificativa técnica correta para essa abordagem de design, que favorece a reutilização de código e a modularidade.",
+        "armadilha_dos_distratores": "A alternativa B é um distrator comum para quem reconhece a veracidade de ambas as afirmações, mas não consegue conectar o princípio de design (II) com a implementação prática (I), tratando-os como fatos isolados. A alternativa C poderia atrair um aluno que não compreende os benefícios do baixo acoplamento, julgando a justificativa como falsa ou irrelevante. As alternativas D e E indicam uma falha na interpretação do texto-base."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "academico_rigoroso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Analisar",
+        "numero_global": 45
+      }
+    },
+    {
+      "numero": 42,
+      "nivel_bloom": "Aplicar",
+      "cenario": "Crie uma classe chamada Produto com os atributos nome, preço e quantidade em estoque. Implemente um construtor que inicialize esses atributos e métodos para exibir informações do produto, calcular o valor total em estoque e adicionar ao estoque. Em seguida, crie uma classe de teste que instancie dois produtos, exiba suas informações, calcule o valor total de um deles e adicione mais itens ao estoque, exibindo as informações atualizadas.",
+      "questao": "Descreva como você implementaria a classe Produto e a classe de teste. Inclua a definição dos métodos e a lógica necessária para realizar as operações solicitadas. Explique também como você garantiria que os dados do produto fossem manipulados corretamente.",
+      "pontos_obrigatorios": [
+        "Definição clara da classe Produto com atributos e construtor.",
+        "Implementação dos métodos exibirInfo(), calcularValorTotalEmEstoque() e adicionarEstoque().",
+        "Criação da classe de teste com instância de produtos e chamada dos métodos, incluindo a lógica de atualização do estoque."
+      ],
+      "gabarito_referencia": "A classe Produto deve ser definida com os atributos nome, preço e quantidade em estoque, e um construtor que inicializa esses atributos. O método exibirInfo() deve imprimir os detalhes do produto, enquanto calcularValorTotalEmEstoque() deve retornar o produto do preço pela quantidade em estoque. O método adicionarEstoque(int quantidade) deve incrementar a quantidade em estoque. Na classe de teste, instanciamos dois objetos Produto, chamamos exibirInfo() para ambos, calculamos o valor total de um deles e, após adicionar itens ao estoque, chamamos exibirInfo() novamente para mostrar as atualizações. Para garantir a manipulação correta dos dados, é importante validar a entrada de dados e garantir que a quantidade não se torne negativa.",
+      "rubrica": {
+        "definicao_da_classe": {
+          "peso": 3,
+          "criterio": "A classe Produto é definida corretamente com atributos e construtor."
+        },
+        "implementacao_dos_metodos": {
+          "peso": 4,
+          "criterio": "Os métodos são implementados corretamente e cumprem suas funções."
+        },
+        "classe_de_teste_e_logica": {
+          "peso": 3,
+          "criterio": "A classe de teste é criada corretamente, com instâncias e lógica de atualização do estoque."
+        }
+      },
+      "pagina_origem": "2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "academico_rigoroso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Lembrar",
+        "numero_global": 46
+      }
+    },
+    {
+      "numero": 43,
+      "nivel_bloom": "Compreender",
+      "enunciado": "Considere a classe Produto com os métodos abaixo:\n\npublic class Produto {\n    private String nome;\n    private double preco;\n    private int quantidade;\n\n    public Produto(String nome, double preco, int quantidade) {\n        this.nome = nome;\n        this.preco = preco;\n        this.quantidade = quantidade;\n    }\n\n    public void exibirInfo() {\n        System.out.println(\"Nome: \" + nome);\n        System.out.println(\"Preço: \" + preco);\n        System.out.println(\"Quantidade: \" + quantidade);\n    }\n\n    public double calcularValorTotalEmEstoque() {\n        return preco * quantidade;\n    }\n\n    public void adicionarEstoque(int quantidade) {\n        this.quantidade += quantidade;\n    }\n}\n\nQual é o propósito do método adicionarEstoque()?",
+      "alternativas": {
+        "A": "Atualizar a quantidade do produto em estoque.",
+        "B": "Calcular o valor total do produto em estoque.",
+        "C": "Exibir as informações do produto.",
+        "D": "Inserir um novo produto no estoque.",
+        "E": "Remover um produto do estoque."
+      },
+      "resposta_correta": "A",
+      "explicacao": {
+        "fundamentacao": "O método adicionarEstoque() é responsável por atualizar a quantidade do produto em estoque, adicionando a quantidade informada.",
+        "erro_B": "O método calcularValorTotalEmEstoque() é responsável por calcular o valor total do produto em estoque.",
+        "erro_C": "O método exibirInfo() é responsável por exibir as informações do produto.",
+        "erro_D": "O método adicionarEstoque() não é responsável por inserir um novo produto no estoque.",
+        "erro_E": "O método adicionarEstoque() não é responsável por remover um produto do estoque."
+      },
+      "pagina_origem": "Página 2",
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "llama",
+        "persona": "banca_concurso",
+        "formato": "multipla_escolha_codigo",
+        "nivel_bloom": "Compreender",
+        "numero_global": 47
+      }
+    },
+    {
+      "numero": 44,
+      "nivel_bloom": "Aplicar",
+      "assertiva_I": "Ao se aplicar a especificação da classe `Aluno`, o método `verificarSituacao()` é capaz de determinar a condição de aprovação ou reprovação de um aluno sem que as notas sejam passadas como parâmetros em sua chamada.",
+      "assertiva_II": "PORQUE o método `verificarSituacao()` invoca diretamente o método `calcularMedia()`, o qual utiliza os atributos internos do objeto para calcular a média aritmética, e com base nesse resultado a situação do aluno é definida.",
+      "alternativas": {
+        "A": "As assertivas I e II são verdadeiras, e a II é uma justificativa correta da I.",
+        "B": "As assertivas I e II são verdadeiras, mas a II não é uma justificativa correta da I.",
+        "C": "A assertiva I é verdadeira e a II é falsa.",
+        "D": "A assertiva I é falsa e a II é verdadeira.",
+        "E": "As assertivas I e II são falsas."
+      },
+      "resposta_correta": "A",
+      "pagina_origem": "3",
+      "gabarito_comentado": {
+        "veredicto_I": "Verdadeiro. O texto especifica a assinatura do método como `verificarSituacao()`, sem parâmetros, indicando que ele opera com dados já contidos no objeto. Citação: 'Crie um método verificarSituacao() que não retorna nada.'",
+        "veredicto_II": "Verdadeiro. A especificação determina que `verificarSituacao()` utilize o resultado de `calcularMedia()` para sua lógica. Citação: 'Este método deve chamar o calcularMedia() e, com base no resultado, imprimir \"APROVADO\" se a média for 7 ou superior, e \"REPROVADO\" caso contrário.'",
+        "relacao_causal": "Verdadeiro. A razão pela qual `verificarSituacao()` não precisa de parâmetros é precisamente porque ele se baseia em outro método (`calcularMedia()`) que acessa o estado interno do objeto (suas notas) para obter o valor necessário para a decisão. A assertiva II explica corretamente o mecanismo interno que torna a assertiva I verdadeira.",
+        "justificativa_final": "Ambas as assertivas estão corretas e a segunda justifica a primeira. O design da classe `Aluno` encapsula os dados (notas) e os métodos que operam sobre eles. O método `verificarSituacao()` não precisa receber as notas como argumento porque ele pode chamar `calcularMedia()`, que já tem acesso aos atributos de nota do objeto, demonstrando o princípio de coesão e encapsulamento.",
+        "armadilha_dos_distratores": "A alternativa B seria escolhida por quem reconhece a veracidade de ambas as assertivas, mas não percebe a relação de causalidade direta entre elas. A alternativa C seria marcada se o candidato acreditasse que `verificarSituacao()` precisaria de parâmetros, mas que a lógica interna descrita na assertiva II estivesse correta. A alternativa D poderia ser escolhida caso o candidato pensasse que `verificarSituacao()` não chama `calcularMedia()`, talvez calculando a média por si só. A alternativa E é para quem não compreendeu a especificação de nenhum dos métodos."
+      },
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gemini",
+        "persona": "banca_concurso",
+        "formato": "assercao_razao",
+        "nivel_bloom": "Aplicar",
+        "numero_global": 48
+      }
+    },
+    {
+      "numero": 45,
+      "nivel_bloom": "Analisar",
+      "cenario": "Uma classe Produto foi criada com os atributos nome, preço e quantidade total em estoque. O construtor inicializa esses atributos e métodos como exibirInfo(), que imprime as informações do produto, calcularValorTotalEmEstoque(), que retorna o valor total do estoque, e adicionarEstoque(int quantidade), que atualiza a quantidade em estoque. Além disso, uma classe Aluno foi desenvolvida com atributos nome, matrícula, nota1, nota2 e notaTrabalho, incluindo métodos para calcular a média e verificar a situação do aluno com base nessa média.",
+      "questao": "Analise as classes Produto e Aluno descritas. Compare a estrutura e a funcionalidade de ambas, destacando as semelhanças e diferenças em relação aos atributos, métodos e suas respectivas finalidades. Como essas classes podem ser utilizadas em um sistema de gerenciamento de loja e de alunos?",
+      "pontos_obrigatorios": [
+        "Identificar os atributos e métodos de ambas as classes, explicando suas funções.",
+        "Comparar as finalidades das classes Produto e Aluno, destacando semelhanças e diferenças.",
+        "Propor um cenário de uso para cada classe em um sistema de gerenciamento, explicando como elas interagem."
+      ],
+      "gabarito_referencia": "As classes Produto e Aluno possuem atributos que representam características essenciais de cada entidade: Produto tem nome, preço e quantidade em estoque, enquanto Aluno possui nome, matrícula e notas. Ambas têm métodos que realizam operações específicas: Produto calcula o valor total em estoque e atualiza a quantidade, enquanto Aluno calcula a média e verifica a situação do aluno. A semelhança reside na estrutura de dados e na presença de métodos que manipulam esses dados. No entanto, suas finalidades são distintas: Produto foca em gerenciamento de estoque, enquanto Aluno lida com avaliação acadêmica. Em um sistema de gerenciamento, a classe Produto pode ser utilizada para controlar o inventário de uma loja, enquanto a classe Aluno pode ser usada para gerenciar o desempenho dos estudantes, permitindo que os dados sejam facilmente acessados e manipulados.",
+      "rubrica": {
+        "identificacao_dos_atributos_metodos": {
+          "peso": 3,
+          "criterio": "Nomeia corretamente os atributos e métodos de ambas as classes, explicando suas funções."
+        },
+        "comparacao_de_finalidades": {
+          "peso": 3,
+          "criterio": "Compara as finalidades das classes, destacando semelhanças e diferenças de forma clara."
+        },
+        "proposta_de_cenario_de_uso": {
+          "peso": 4,
+          "criterio": "Apresenta um cenário de uso para cada classe, explicando como elas interagem em um sistema de gerenciamento."
+        }
+      },
+      "pagina_origem": 2,
+      "metadados_geracao": {
+        "documento_origem": "aula11.pdf",
+        "modelo_llm": "gpt",
+        "persona": "banca_concurso",
+        "formato": "discursiva_rubrica",
+        "nivel_bloom": "Analisar",
+        "numero_global": 49
+      }
+    }
+  ]
+}
